@@ -1,0 +1,10 @@
+name: PhysicsAnomalies
+version: 1.0.0
+main: me.murtato.physicsanomalies.bukkit.PhysicsAnomaliesPlugin
+api-version: '1.21.11'
+
+commands:
+  automata:
+    description: Control the automaton
+    usage: /automata <spawn|restart>
+
