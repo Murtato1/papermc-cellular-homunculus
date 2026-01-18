@@ -1,0 +1,51 @@
+# =========================
+# Gradle / Java
+# =========================
+.gradle/
+build/
+out/
+*.class
+*.jar
+!gradlew
+!gradlew.bat
+
+# =========================
+# IDEs / Editors
+# =========================
+.vscode/
+.idea/
+*.iml
+
+# =========================
+# OS junk
+# =========================
+.DS_Store
+Thumbs.db
+*~
+*.swp
+*.swo
+
+# =========================
+# Logs
+# =========================
+*.log
+logs/
+
+# =========================
+# Minecraft / Paper server
+# =========================
+server/**
+
+# (Optional: keep a README in server/)
+!server/README.md
+
+# =========================
+# Gradle wrapper cache
+# =========================
+**/gradle/wrapper/dists/
+
+# =========================
+# Env / secrets
+# =========================
+.env
+*.env
